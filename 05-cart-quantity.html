@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Cart Quantity</title>
+  </head>
+  <body>
+
+    <p>Cart Quantity</p>
+
+    <button onclick="
+    //condition
+      console.log(`Cart Quantity: ${cartQuantity}`);
+    //action
+    ">Show Quantity</button>
+
+    <button onclick="
+    //So basically, a new condition was made here again, 
+    //then it was printed when the button was clicked.
+  
+    //condition
+      cartQuantity = cartQuantity + 1;
+      /*
+      cartQuantity += 1;
+      cartQuantity++;
+      This is the same condition above
+      */
+      console.log(`Cart Quantity:  ${cartQuantity}`);
+    //action
+    ">Add to Cart</button>
+
+    <button onclick="
+    //condition
+    // + means add the 2 and = is the result
+      cartQuantity += 2;
+      console.log(`Cart Quantity: ${cartQuantity}`);
+    //action
+    ">+2</button>
+
+    <button onclick="
+    //condition
+      cartQuantity = cartQuantity + 3;
+      console.log(`Cart Quantity: ${cartQuantity}`);
+    //action
+    ">+3</button>
+    
+    <button onclick="
+      cartQuantity += 4;
+      console.log(`Cart Quantity: ${cartQuantity}`);
+    ">+4</button>
+
+    <button onclick="
+      cartQuantity += 5;
+      console.log(`Cart Quantity: ${cartQuantity}`);
+    ">+5</button>
+
+    <button onclick="
+    //condition
+      cartQuantity = cartQuantity - cartQuantity;
+      console.log(`Cart was reset.`);
+      console.log(`Cart Quantity: ${cartQuantity}`);
+    //action
+    ">Reset Cart</button>
+
+    <button onclick = "
+    //decreasing the items of the cart
+      cartQuantity --;
+      console.log(`Cart Quantity: ${cartQuantity}`);
+    ">Remove from cart</button>
+
+    <button onclick="
+      cartQuantity -= 2;
+      console.log(`Cart Quantity: ${cartQuantity}`);
+    ">-2</button>
+
+    <button onclick="
+      cartQuantity -= 3;
+      console.log(`Cart Quantity: ${cartQuantity}`);
+    ">-3</button>
+
+    <script>
+      let cartQuantity = 0;
+    </script>
+  </body>
+</html>
